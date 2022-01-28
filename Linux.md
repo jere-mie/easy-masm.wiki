@@ -18,3 +18,5 @@ rm -rf ~/.wine
 winecfg
 ```
 This should take a while, between 5 and 10 minutes.
+
+**NOTE**: make sure your terminal isn't in the `src` folder. If you are in the `src` folder, run `cd ..` to go back to the root of the `easy-masm` directory. (Also make sure you aren't in the `lib` folder. Similarly, run `cd ..` to go back in the correct folder).
