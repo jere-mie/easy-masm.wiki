@@ -1,6 +1,9 @@
 ## [Home](https://github.com/jere-mie/easy-masm/wiki)
 
 
+## [Replit](https://github.com/jere-mie/easy-masm/wiki/Replit)
+
+
 ## [Windows](https://github.com/jere-mie/easy-masm/wiki/Windows)
 
 
