@@ -5,7 +5,9 @@ git clone https://github.com/jere-mie/easy-masm
 ```
 **NOTE**: If you're having issues with this command, you need to install git. Download and install it [here](https://git-scm.com/download/win). Select the "64-bit Git for Windows Setup" option.
 
-2. Edit the `source.asm` file in the `src` folder as you need (or it can serve as a template for each new project) \
+2. Run `cd easy-masm` to go into the Easy-MASM directory.
+
+3. Edit the `source.asm` file in the `src` folder as you need (or it can serve as a template for each new project) \
 **NOTE**: Make sure you put all of your `.asm` files you want to run in the `src` folder. If they are not in the `src` folder they won't be run \
 **NOTE**: If you're trying to run an example MASM file from another source, make sure you include these two lines after `INCLUDELIB Irvine32.lib`. If you don't include the following two lines, the program will not be able to run.
 ```
@@ -13,7 +15,7 @@ INCLUDELIB kernel32.lib
 INCLUDELIB user32.lib
 ```
 
-3. Run your program!
+4. Run your program!
 - If you're using PowerShell, type `"./run source"`
 - If you're using Command Prompt, type `"run source"`
 
