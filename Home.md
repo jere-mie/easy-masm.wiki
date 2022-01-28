@@ -10,6 +10,7 @@ Make sure you have git installed. Download and install it [here](https://git-scm
 ## Install Easy-MASM On Your System
 * [Windows](https://github.com/jere-mie/easy-masm/wiki/Windows)
 * [Linux](https://github.com/jere-mie/easy-masm/wiki/Linux)
+* [MacOS](https://github.com/jere-mie/easy-masm/wiki/Linux)
 
 ## See Easy-MASM in action
 ![easy-masm](https://user-images.githubusercontent.com/47261508/150897022-f96b097d-8246-435c-8caf-37eb6949b10f.gif)
