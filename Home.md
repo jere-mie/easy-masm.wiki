@@ -1,5 +1,5 @@
 # Easy-MASM
-## The simplest way to assemble, link, and run masm32 files on Windows or Linux
+The simplest way to assemble, link, and run masm32 files on Windows or Linux
 
 ## Introduction video
 Check out [this video](https://youtu.be/-pYwO4sTpxI) where I quickly install easy-masm, edit a file, and run it on Windows and Linux (all in under 3 minutes)!
@@ -7,5 +7,5 @@ Check out [this video](https://youtu.be/-pYwO4sTpxI) where I quickly install eas
 ## Prerequisites before getting started
 Make sure you have git installed. Download and install it [here](https://git-scm.com/download/win). Select the "64-bit Git for Windows Setup" option. (If you're using Linux, either you already have git installed or you already know how to install it).
 
-## Yes, Easy-MASM really is this easy
+## See Easy-MASM in action
 ![easy-masm](https://user-images.githubusercontent.com/47261508/150897022-f96b097d-8246-435c-8caf-37eb6949b10f.gif)
