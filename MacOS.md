@@ -7,7 +7,7 @@ Check out [this article](https://github.com/jere-mie/easy-masm/wiki/Replit) for 
 
 ---
 
-### The following is outdated and only applies if you're interested in running Easy-MASM on your actual computer. I STRONGLY recommend you check out the [Replit section](https://github.com/jere-mie/easy-masm/wiki/Replit) to run Easy-MASM in your browser!
+## Note: the following is outdated and only applies if you're interested in running Easy-MASM on your actual computer. I STRONGLY recommend you check out the [Replit section](https://github.com/jere-mie/easy-masm/wiki/Replit) to run Easy-MASM in your browser!
 
 Unfortunately, since Wine is no longer available on newer versions of MacOS, there is no easy way to get Easy-MASM to work on MacOS. There are two main options to get Easy-MASM running:
 1. Using SSH to connect to a remote server, and run Easy-MASM there. If you can connect to a Linux server, then you can use Wine to get Easy-MASM running. 
