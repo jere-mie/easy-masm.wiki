@@ -2,8 +2,8 @@
 
 ### UPDATE: Thanks to Replit.com, you can now run Easy-MASM from your web browser!
 
+This is **the best way** to run MASM on MacOS, with 0 installation required to get running!
 Check out [this article](https://github.com/jere-mie/easy-masm/wiki/Replit) for more info!
-
 
 ---
 
