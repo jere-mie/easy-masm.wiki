@@ -18,6 +18,7 @@ Make sure you have git installed. Download and install it [here](https://git-scm
 
 ## Install Easy-MASM On Your System
 
+* [Web Browser (Cross Platform)](https://github.com/jere-mie/easy-masm/wiki/Replit)
 * [Windows](https://github.com/jere-mie/easy-masm/wiki/Windows)
 * [Linux](https://github.com/jere-mie/easy-masm/wiki/Linux)
 * [MacOS](https://github.com/jere-mie/easy-masm/wiki/Linux)
