@@ -1,7 +1,9 @@
 ## Run Easy-MASM in your web browser!
 
 Thanks to Replit.com, Easy-MASM is now fully-runnable from a web browser!  
-The instructions to get it set up are as follows:
+Feel free to [watch this video](https://www.youtube.com/watch?v=Mjgqyy3IRf8) to get started!  
+
+The written instructions to get it set up are as follows:
 
 1. Sign up for Replit at https://replit.com
 2. Download and extract [this zip file](https://github.com/jere-mie/easy-masm/releases/download/replit/easy-masm-replit.zip)
@@ -15,6 +17,10 @@ The instructions to get it set up are as follows:
 10. It should take a couple of minutes for everything to finish up. After that, click "Run" once more.
 11. Edit the "source.asm" file in the "src" folder, then when you're ready to run, click the "Run" button again!
 12. Come back to https://replit.com to continue editing your files later!
+
+## [Video Instructions](https://www.youtube.com/watch?v=Mjgqyy3IRf8)
+
+If you prefer, you can [watch this video](https://www.youtube.com/watch?v=Mjgqyy3IRf8) to see the set up process.
 
 ## Troubleshooting
 
