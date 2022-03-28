@@ -29,3 +29,9 @@ You may have noticed that you can only run the `source.asm` file in the `src` di
     - To change the program you run, simply change `source` to whatever filename you wish to run **(without the .asm at the end)**
     - So to run `Assignment1.asm`, simply change the first line of the `.replit` file to: `run = "chmod +x run.sh && ./run.sh Assignment1"`
     - **MAKE SURE** you do not include the `.asm` at the end. Notice how it says `run = "chmod +x run.sh && ./run.sh Assignment1"` instead of `Assignment1.asm`.
+
+## WARNING - Keeping your work private on Replit
+
+By default, every repl you make on Replit is open and viewable to the public if they have your username or the URL to your repl. For this reason, whenever you're using Replit for anything school-related, I **strongly recommend** making your username something that people won't guess, and not publicly posting the URL to any of your repls. If you do often share your work on Replit with others, it may be better to create a new account specifically for school.
+
+If you take the proper steps (your username isn't your exact name, and you're not sharing the link to any of your work publicly) you shouldn't need to worry about your work being seen by others.
