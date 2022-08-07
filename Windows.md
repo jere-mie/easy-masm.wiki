@@ -1,6 +1,6 @@
 ## Prerequisites before getting started with a local install
 
-Make sure you have git installed. Download and install it [here](https://git-scm.com/download/win). Select the "64-bit Git for Windows Setup" option. (If you're using Linux, either you already have git installed or you already know how to install it).
+Make sure you have git installed. Download and install it [here](https://git-scm.com/download/win). Select the "64-bit Git for Windows Setup" option.
 
 ## Steps For Windows Users
 1. Clone this repo and save to your desired location:
