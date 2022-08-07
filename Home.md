@@ -8,11 +8,15 @@ Thanks to Replit, Easy-MASM is now runnable in your web browser! This is perfect
 
 ---
 
-## Introduction video
+## Instructional Videos
 
-Check out [this video](https://youtu.be/-pYwO4sTpxI) where I quickly install easy-masm, edit a file, and run it on Windows and Linux (all in under 3 minutes)!
+### Run in the Browser
+Check out [this video](https://www.youtube.com/watch?v=x0lxJ2Yd9QM) where I go through the process of installing Easy-MASM on Replit, and running it in the browser.
 
-## Prerequisites before getting started
+### Local Install
+Check out [this video](https://youtu.be/-pYwO4sTpxI) where I quickly install Easy-MASM, edit a file, and run it on Windows and Linux (all in under 3 minutes)!
+
+## Prerequisites before getting started with a local install
 
 Make sure you have git installed. Download and install it [here](https://git-scm.com/download/win). Select the "64-bit Git for Windows Setup" option. (If you're using Linux, either you already have git installed or you already know how to install it).
 
