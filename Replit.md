@@ -2,6 +2,12 @@
 
 Thanks to Replit.com, Easy-MASM is now fully-runnable from a web browser!  
 
+### Instructional Video
+
+For a detailed video on how to set up Easy-MASM on Replit, click [here](https://www.youtube.com/watch?v=x0lxJ2Yd9QM).
+
+### Written Instructions
+
 The written instructions to get it set up are as follows:
 
 1. Sign up for Replit at https://replit.com and log in
