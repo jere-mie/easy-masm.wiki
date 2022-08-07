@@ -7,7 +7,7 @@ The written instructions to get it set up are as follows:
 1. Sign up for Replit at https://replit.com and log in
 2. Head to https://replit.com and log in (if you aren't already logged in)
 3. Click the "+" button at the top right
-4. Under "Template", Select **"Nix (beta)"** and name your Repl something appropriate (for example, "Easy-MASM", or "COMP-2660"). Then hit "Create Repl"
+4. Under "Template", Select **"Blank Repl"** and name your Repl something appropriate (for example, "Easy-MASM", or "COMP-2660"). Then hit "Create Repl"
 5. Give it a minute to load up, and you should see an online editor on your screen
 6. Now, go to the "console" or "shell" tab on the right, and paste in the following script:
 
@@ -25,6 +25,7 @@ You may have noticed that you can only run the `source.asm` file in the `src` di
 1. Create your new `.asm` file. For convenience, let's say it's called `"Assignment1.asm"`
     - **Note**: Make sure the file is in the `src` directory. If it isn't, the program won't run.
 2. Edit the `.replit` file:
+    - To view the `.replit` file, first click on the three dots at the top right of the "files" tab, then select "show hidden files". You can now select and edit the `.replit` file.
     - The `.replit` file should have a line that reads: `run = "chmod +x run.sh && ./run.sh source"`.
     - To change the program you run, simply change `source` to whatever filename you wish to run **(without the .asm at the end)**
     - So to run `Assignment1.asm`, simply change the first line of the `.replit` file to: `run = "chmod +x run.sh && ./run.sh Assignment1"`
