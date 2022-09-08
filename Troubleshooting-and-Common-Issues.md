@@ -1,17 +1,5 @@
 ## FAQ/Common Errors
 
-### "When I try to run, I get the following error: **'The term 'run' is not recognized as the name of a cmdlet...'"**
-* You are probably using PowerShell, so try running `./run source`
-* It is also possible you are in either the `src` folder or `lib` folder. Run `cd ..` to go back to the right folder
-
----
-
-### "When I try to run, I get the following error: **'. is not recognized as an internal or external command...'"**
-* You are probably using CMD, so try running `run source`
-* It is also possible you are in either the `src` folder or `lib` folder. Run `cd ..` to go back to the right folder
-
----
-
 ### "When I try to run, I get the following error: **'-bash: run: command not found' or '-bash: ./run: No such file or directory'"** 
 * You are probably using Linux (Bash), so try running `./run.sh source`
 * It is also possible you are in either the `src` folder or `lib` folder. Run `cd ..` to go back to the right folder
